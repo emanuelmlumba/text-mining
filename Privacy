@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Text Mining</title>
+</head>
+<body>
+  <h1>Privacy Policy – Text Mining</h1>
+  <p><strong>Effective Date:</strong> December 24, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>Text Mining is an application developed for academic research and data analysis. It supports the collection, processing, and analysis of publicly accessible social media information.</p>
+
+  <h2>2. Information We Collect</h2>
+  <p>Depending on the permissions granted by the relevant platform, the application may process publicly accessible Facebook Page posts, comments, publication dates, and engagement information.</p>
+  <p>We do not intentionally collect private messages, passwords, or confidential personal information.</p>
+
+  <h2>3. How We Use Information</h2>
+  <ul>
+    <li>Academic research and statistical analysis.</li>
+    <li>Social media text mining.</li>
+    <li>Sentiment and opinion analysis.</li>
+    <li>Identifying patterns and trends in public discussions.</li>
+  </ul>
+
+  <h2>4. Data Storage and Security</h2>
+  <p>Research data is stored in controlled research environments. Appropriate measures are used to protect information against unauthorized access, disclosure, alteration, or misuse.</p>
+
+  <h2>5. Data Sharing</h2>
+  <p>Research findings may be presented in academic reports and publications. Personal information will not intentionally be disclosed in research outputs. Data will not be sold to third parties.</p>
+
+  <h2>6. Data Retention</h2>
+  <p>Information is retained only for as long as necessary for research objectives and applicable legal and academic requirements. Information no longer required will be securely deleted.</p>
+
+  <h2>7. User Rights and Data Deletion</h2>
+  <p>Individuals may request information about personal data associated with this application and request deletion where applicable. See our <a href="data-deletion.html">Data Deletion Instructions</a>.</p>
+
+  <h2>8. Third-Party Services</h2>
+  <p>The application may use Meta Platforms technologies, including Facebook Graph API, subject to applicable Meta terms, policies, and permissions.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>This policy may be updated to reflect changes in research activities, application functionality, or applicable regulations.</p>
+
+  <h2>10. Contact Information</h2>
+  <p><strong>Application:</strong> Text Mining</p>
+  <p><strong>Researcher/Developer:</strong> Emanuel Mlumba Kiula</p>
+  <p><strong>Email:</strong> YOUR_EMAIL_ADDRESS</p>
+</body>
+</html>
